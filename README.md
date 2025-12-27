@@ -6,7 +6,7 @@ Unlike many analytical or classic optimization approaches that rely on strong as
 ## TL;DR
 - **Goal:** Learn an optimal **risk-averse** liquidation policy that balances expected proceeds vs downside risk during execution.
 - **Approach:** PPO + **CVaR** (Conditional Value-at-Risk) estimator integrated into the reward (risk-penalized objective).
-- **Results:**Achieves parity with benchmark while offering **lower computational burden** and **easy extensibility** to other risk metrics / dynamics.
+- **Results:** Achieves parity with benchmark while offering **lower computational burden** and **easy extensibility** to other risk metrics / dynamics.
 - **Tech:** Python, PyTorch, Gymnasium, NumPy (and optional TensorBoard for logging).
 
 ---
